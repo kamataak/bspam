@@ -7,7 +7,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">bspam</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">1.2.5</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">1.2.6</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -39,8 +39,7 @@
 
       <div class="section-desc"><p>Main functions for data preparation, model calibration, and scoring.</p></div>
 
-
-    </div><div class="section level2">
+      <dl></dl></div><div class="section level2">
 
 
 
@@ -50,32 +49,55 @@
           <code><a href="prep.html">prep()</a></code>
 
         </dt>
-        <dd>This file includes utilities of bspam package.</dd>
-      </dl><dl><dt>
+        <dd>Prepare response data for bspam analyses</dd>
 
-          <code><a href="get.cases.html">get.cases()</a></code>
-
-        </dt>
-        <dd>Returns cases (person and occasion) applied in [fit.model] function.</dd>
-      </dl><dl><dt>
+        <dt>
 
           <code><a href="fit.model.html">fit.model()</a></code>
 
         </dt>
-        <dd>Estimate the model parameters</dd>
-      </dl><dl><dt>
+        <dd>Fit the speed-accuracy psychometric model</dd>
+
+        <dt>
 
           <code><a href="scoring.html">scoring()</a></code>
 
         </dt>
-        <dd>Estimate factor scores with task-level model</dd>
+        <dd>Estimate person scores from a calibrated speed-accuracy model</dd>
+
+        <dt>
+
+          <code><a href="get.cases.html">get.cases()</a></code>
+
+        </dt>
+        <dd>Create person-by-occasion case identifiers</dd>
+
+        <dt>
+
+          <code><a href="summary.fit.model.html">summary(<i>&lt;fit.model&gt;</i>)</a></code>
+
+        </dt>
+        <dd>Summarize a fitted bspam model</dd>
+
+        <dt>
+
+          <code><a href="summary.scoring.html">summary(<i>&lt;scoring&gt;</i>)</a></code>
+
+        </dt>
+        <dd>Summarize bspam scoring results</dd>
+
+        <dt>
+
+          <code><a href="summary.fit.model.testlet.html">summary(<i>&lt;fit.model.testlet&gt;</i>)</a></code>
+
+        </dt>
+        <dd>Summarize a fitted testlet model</dd>
       </dl></div><div class="section level2">
       <h2 id="plotting-functions">Plotting Functions<a class="anchor" aria-label="anchor" href="#plotting-functions"></a></h2>
 
       <div class="section-desc"><p>Functions for visualizing calibration and scoring results.</p></div>
 
-
-    </div><div class="section level2">
+      <dl></dl></div><div class="section level2">
 
 
 
@@ -85,107 +107,21 @@
           <code><a href="plot.task.html">plot(<i>&lt;task&gt;</i>)</a></code>
 
         </dt>
-        <dd>Plot function to show graph of fit.model class</dd>
-      </dl><dl><dt>
+        <dd>Plot calibrated task parameters</dd>
+
+        <dt>
 
           <code><a href="plot.person.html">plot(<i>&lt;person&gt;</i>)</a></code>
 
         </dt>
-        <dd>Plot function to show graph of scoring class</dd>
-      </dl><dl><dt>
+        <dd>Plot estimated person scores</dd>
 
-          <code><a href="plot.wcpm.html">plot(<i>&lt;wcpm&gt;</i>)</a></code>
-
-        </dt>
-        <dd>Plot function to show graph of wcpm information from scoring class</dd>
-      </dl><dl><dt>
+        <dt>
 
           <code><a href="plot.information.html">plot(<i>&lt;information&gt;</i>)</a></code>
 
         </dt>
-        <dd>Plot function to show information of calibration</dd>
-      </dl></div><div class="section level2">
-      <h2 id="advanced-and-utility-functions">Advanced and Utility Functions<a class="anchor" aria-label="anchor" href="#advanced-and-utility-functions"></a></h2>
-
-      <div class="section-desc"><p>Additional exported functions for advanced analyses and data processing.</p></div>
-
-
-    </div><div class="section level2">
-
-
-
-
-      <dl><dt>
-
-          <code><a href="fit.model.testlet.html">fit.model.testlet()</a></code>
-
-        </dt>
-        <dd>Fit model with testlet</dd>
-      </dl><dl><dt>
-
-          <code><a href="run.mcem.html">run.mcem()</a></code>
-
-        </dt>
-        <dd>Base function for fitting the speed-accuracy model by MCEM</dd>
-      </dl><dl><dt>
-
-          <code><a href="agg.word.html">agg.word()</a></code>
-
-        </dt>
-        <dd>agg.word function to aggregate word information to sentence or passage level</dd>
-      </dl><dl><dt>
-
-          <code><a href="desc.data.html">desc.data()</a></code>
-
-        </dt>
-        <dd>desc.data function to describe data information</dd>
-      </dl></div><div class="section level2">
-      <h2 id="example-data-and-results">Example Data and Results<a class="anchor" aria-label="anchor" href="#example-data-and-results"></a></h2>
-
-      <div class="section-desc"><p>Example data sets and calibration results included with bspam.</p></div>
-
-
-    </div><div class="section level2">
-
-
-
-
-      <dl><dt>
-
-          <code><a href="passage2.html">passage2</a></code>
-
-        </dt>
-        <dd>Passage-level Oral Reading Fluency assessment data set</dd>
-      </dl><dl><dt>
-
-          <code><a href="sentence.level.data.html">sentence.level.data</a></code>
-
-        </dt>
-        <dd>Sentence-level Oral Reading Fluency assessment data set</dd>
-      </dl><dl><dt>
-
-          <code><a href="sentence.cens.low.html">sentence.cens.low</a></code>
-
-        </dt>
-        <dd>Sentence-level data set with low censoring</dd>
-      </dl><dl><dt>
-
-          <code><a href="sentence.cens.high.html">sentence.cens.high</a></code>
-
-        </dt>
-        <dd>Sentence-level data set with high censoring</dd>
-      </dl><dl><dt>
-
-          <code><a href="passage.calib.mcem.html">passage.calib.mcem</a></code>
-
-        </dt>
-        <dd>Task calibration example output object by MCEM</dd>
-      </dl><dl><dt>
-
-          <code><a href="passage.calib.bayes.html">passage.calib.bayes</a></code>
-
-        </dt>
-        <dd>Task calibration example output object by Bayes</dd>
+        <dd>Plot model-based WCPM information</dd>
       </dl></div>
   </main><aside class="col-md-3"><nav id="toc" aria-label="Table of contents"><h2>On this page</h2>
     </nav></aside></div>
@@ -196,7 +132,7 @@
 </div>
 
 <div class="pkgdown-footer-right">
-  <p>Site built with <a href="https://pkgdown.r-lib.org/" class="external-link">pkgdown</a> 2.1.1.</p>
+  <p>Site built with <a href="https://pkgdown.r-lib.org/" class="external-link">pkgdown</a> 2.2.1.</p>
 </div>
 
     </footer></div>

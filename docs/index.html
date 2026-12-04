@@ -5,14 +5,14 @@
 <meta charset="utf-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-<title>Speed-Accuracy Psychometric Modeling for Binomial Count Outcome Data with R • bspam</title>
+<title>Speed-Accuracy Psychometric Modeling for Binomial Count Outcome Data • bspam</title>
 <script src="deps/jquery-3.6.0/jquery-3.6.0.min.js"></script><meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <link href="deps/bootstrap-5.3.1/bootstrap.min.css" rel="stylesheet">
 <script src="deps/bootstrap-5.3.1/bootstrap.bundle.min.js"></script><link href="deps/font-awesome-6.4.2/css/all.min.css" rel="stylesheet">
 <link href="deps/font-awesome-6.4.2/css/v4-shims.min.css" rel="stylesheet">
-<script src="deps/headroom-0.11.0/headroom.min.js"></script><script src="deps/headroom-0.11.0/jQuery.headroom.min.js"></script><script src="deps/bootstrap-toc-1.0.1/bootstrap-toc.min.js"></script><script src="deps/clipboard.js-2.0.11/clipboard.min.js"></script><script src="deps/search-1.0.0/autocomplete.jquery.min.js"></script><script src="deps/search-1.0.0/fuse.min.js"></script><script src="deps/search-1.0.0/mark.min.js"></script><!-- pkgdown --><script src="pkgdown.js"></script><meta property="og:title" content="Speed-Accuracy Psychometric Modeling for Binomial Count Outcome Data with R">
-<meta name="description" content="This is an R package that contains functions to fit the speed-accuracy psychometric model for count outcome data (Potgieter, Kamata &amp; Kara, 2017; Kara, Kamata, Potgieter &amp; Nese, 2020), where the accuracy is modeled by a binomial count latent variable model. For example, the use of this modeling technique allows model-based calibration and scoring for oral reading fluency (ORF) assessment data.">
-<meta property="og:description" content="This is an R package that contains functions to fit the speed-accuracy psychometric model for count outcome data (Potgieter, Kamata &amp; Kara, 2017; Kara, Kamata, Potgieter &amp; Nese, 2020), where the accuracy is modeled by a binomial count latent variable model. For example, the use of this modeling technique allows model-based calibration and scoring for oral reading fluency (ORF) assessment data.">
+<script src="deps/headroom-0.11.0/headroom.min.js"></script><script src="deps/headroom-0.11.0/jQuery.headroom.min.js"></script><script src="deps/bootstrap-toc-1.0.1/bootstrap-toc.min.js"></script><script src="deps/clipboard.js-2.0.11/clipboard.min.js"></script><script src="deps/search-1.0.0/autocomplete.jquery.min.js"></script><script src="deps/search-1.0.0/fuse.min.js"></script><script src="deps/search-1.0.0/mark.min.js"></script><!-- pkgdown --><script src="pkgdown.js"></script><meta property="og:title" content="Speed-Accuracy Psychometric Modeling for Binomial Count Outcome Data">
+<meta name="description" content="Provides functions to fit speed-accuracy psychometric models for binomial count outcome data. The models jointly represent accuracy and response time and can be used for model-based calibration and scoring of oral reading fluency (ORF) assessment data. The methods are based on Potgieter, Kamata and Kara (2017) &lt;doi:10.48550/arXiv.1705.10446&gt; and Kara, Kamata, Potgieter and Nese (2020) &lt;doi:10.1177/0013164419900208&gt;.">
+<meta property="og:description" content="Provides functions to fit speed-accuracy psychometric models for binomial count outcome data. The models jointly represent accuracy and response time and can be used for model-based calibration and scoring of oral reading fluency (ORF) assessment data. The methods are based on Potgieter, Kamata and Kara (2017) &lt;doi:10.48550/arXiv.1705.10446&gt; and Kara, Kamata, Potgieter and Nese (2020) &lt;doi:10.1177/0013164419900208&gt;.">
 </head>
 <body>
     <a href="#main" class="visually-hidden-focusable">Skip to contents</a>
@@ -22,7 +22,7 @@
 
     <a class="navbar-brand me-2" href="index.html">bspam</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">1.2.5</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">1.2.6</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -54,9 +54,10 @@
   <main id="main" class="col-md-9"><div class="section level1">
 <div class="page-header"><h1 id="bspam">bspam<a class="anchor" aria-label="anchor" href="#bspam"></a>
 </h1></div>
+<p><strong>CRAN Downloads:</strong> <a href="https://r-pkg.org/pkg/bspam" class="external-link"><img src="https://cranlogs.r-pkg.org/badges/grand-total/bspam?color=blue" alt="Downloads"></a></p>
 </div>
 <div class="section level1">
-<h1 id="speed-accuracy-psychometric-modeling-for-binomial-count-outcome-data-with-r">Speed-Accuracy Psychometric Modeling for Binomial Count Outcome Data with R<a class="anchor" aria-label="anchor" href="#speed-accuracy-psychometric-modeling-for-binomial-count-outcome-data-with-r"></a>
+<h1 id="speed-accuracy-psychometric-modeling-for-binomial-count-outcome-data">Speed-Accuracy Psychometric Modeling for Binomial Count Outcome Data<a class="anchor" aria-label="anchor" href="#speed-accuracy-psychometric-modeling-for-binomial-count-outcome-data"></a>
 </h1>
 <p><code>bspam</code> is an R package that contains functions to fit the speed-accuracy psychometric model for repeatedly measured count outcome data (Potgieter, Kamata &amp; Kara, 2017; Kara, Kamata, Potgieter &amp; Nese, 2020), where the accuracy and speed are modeled by a binomial count and a log-normal latent variable models, respectively.</p>
 <p>For example, the use of this modeling technique allows model-based calibration and scoring for oral reading fluency (ORF) assessment data. This document demonstrates some uses of the <code>bspam</code> package by using an ORF assessment data set.</p>
@@ -107,7 +108,7 @@
 </tr>
 </tbody>
 </table>
-<p>Advanced users can also access lower-level functions such as <code><a href="reference/run.mcem.html">run.mcem()</a></code>, <code><a href="reference/run.scoring.html">run.scoring()</a></code>, <code><a href="reference/bayes.html">bayes()</a></code>, and <code><a href="reference/bayes.wcpm.html">bayes.wcpm()</a></code>. See the package help pages for details.</p>
+<p>Advanced users can also access lower-level functions such as <code><a href="reference/run.mcem.html">run.mcem()</a></code>, <code><a href="reference/run.scoring.html">run.scoring()</a></code>, <code>bayes()</code>, and <code>bayes.wcpm()</code>. See the package help pages for details.</p>
 </div>
 <div class="section level2">
 <h2 id="installation">Installation:<a class="anchor" aria-label="anchor" href="#installation"></a>
@@ -122,7 +123,9 @@
 <li>Install <code>bspam</code> by running the following R code.</li>
 </ol>
 <div class="sourceCode" id="cb2"><pre class="downlit sourceCode r">
-<code class="sourceCode R"><span><span class="fu">remotes</span><span class="fu">::</span><span class="fu"><a href="https://remotes.r-lib.org/reference/install_github.html" class="external-link">install_github</a></span><span class="op">(</span><span class="st">"kamataak/bspam"</span><span class="op">)</span></span></code></pre></div>
+<code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/utils/install.packages.html" class="external-link">install.packages</a></span><span class="op">(</span><span class="st">"bspam"</span><span class="op">)</span> <span class="co"># install from CRAN</span></span></code></pre></div>
+<div class="sourceCode" id="cb3"><pre class="downlit sourceCode r">
+<code class="sourceCode R"><span><span class="fu">remotes</span><span class="fu">::</span><span class="fu"><a href="https://remotes.r-lib.org/reference/install_github.html" class="external-link">install_github</a></span><span class="op">(</span><span class="st">"kamataak/bspam"</span><span class="op">)</span> <span class="co"># install from GitHub</span></span></code></pre></div>
 <div class="section level3">
 <h3 id="optional">Optional:<a class="anchor" aria-label="anchor" href="#optional"></a>
 </h3>
@@ -191,7 +194,7 @@
 <h3 id="load-packages">Load Packages<a class="anchor" aria-label="anchor" href="#load-packages"></a>
 </h3>
 <p>Load required packages, and view the example data set <code>passage2</code>.</p>
-<div class="sourceCode" id="cb3"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb4"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://tidyverse.tidyverse.org" class="external-link">tidyverse</a></span><span class="op">)</span></span>
 <span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://kamataak.github.io/bspam/">bspam</a></span><span class="op">)</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/utils/View.html" class="external-link">View</a></span><span class="op">(</span><span class="va">passage2</span><span class="op">)</span></span></code></pre></div>
@@ -200,7 +203,7 @@
 <h3 id="task-ie-passage-calibration">Task (i.e., Passage) Calibration<a class="anchor" aria-label="anchor" href="#task-ie-passage-calibration"></a>
 </h3>
 <p>Calibrate the passages using the <code><a href="reference/fit.model.html">fit.model()</a></code> function by implementing the Monte Carlo EM algorithm described in Potgieter et al. (2017).</p>
-<div class="sourceCode" id="cb4"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb5"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">MCEM_run</span> <span class="op">&lt;-</span> <span class="fu"><a href="reference/fit.model.html">fit.model</a></span><span class="op">(</span>data <span class="op">=</span> <span class="va">passage2</span>,</span>
 <span>                      person.id <span class="op">=</span> <span class="st">"id.student"</span>,</span>
 <span>                      task.id <span class="op">=</span> <span class="st">"id.passage"</span>,</span>
@@ -221,7 +224,7 @@
 <p>For Bayesian calibration (<code>est = "bayes"</code>), <code>bspam</code> automatically selects the estimation engine: Stan is used when the data are complete, and JAGS is used when missing observations are present.</p>
 <p>By default, the standard errors for the model parameters are not estimated. This will allow one to increase the number of Monte-Carlo iterations <code>reps.in</code> to improve the quality of the model parameter estimates, while minimizing the computation time. The number of <code>reps.in</code> should be 50 to 100 in realistic calibrations. Also note that <code>k.in</code> is the number of imputations for the MCEM algorithm, where the default is 5. Note that SE’s for model parameters are not required for running the <code><a href="reference/scoring.html">scoring()</a></code> function to estimate latent factor scores and WCPM scores in the next step. If standard errors for model parameters are desired, an additional argument <code>se = "analytic"</code> or <code>se = "bootstrap"</code> needs to be added to the <code><a href="reference/fit.model.html">fit.model()</a></code> function.</p>
 <p>Passage calibration can also be done by using the <code>est = "bayes"</code> option, which implements a fully Bayesian approach through Gibbs sampling or Hamiltonian Monte Carlo with JAGS and Stan, respectively. Currently, Stan will be used with complete data, that is, if all students have data on all passages. Otherwise, JAGS will be used as it provides faster computations with missing observations. Note that <code>bspam</code> runs JAGS in the auto mode, which does not require the user to supply any specifications for Bayesian estimation (e.g., number of the iterations) or monitor convergence. The standard deviations of the posterior distributions are reported as the standard errors. A specification for the <code><a href="reference/fit.model.html">fit.model()</a></code> function can look like as follows.</p>
-<div class="sourceCode" id="cb5"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb6"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">Bayes_run</span> <span class="op">&lt;-</span> <span class="fu"><a href="reference/fit.model.html">fit.model</a></span><span class="op">(</span>data <span class="op">=</span> <span class="va">passage2</span>,</span>
 <span>                       person.id <span class="op">=</span> <span class="st">"id.student"</span>,</span>
 <span>                       task.id <span class="op">=</span> <span class="st">"id.passage"</span>,</span>
@@ -244,7 +247,7 @@
 <h4 id="scoring-for-all-cases">Scoring for All Cases<a class="anchor" aria-label="anchor" href="#scoring-for-all-cases"></a>
 </h4>
 <p>To estimate WCPM scores for all observations in the data set <code>passage2</code>, we use the <code><a href="reference/scoring.html">scoring()</a></code> function as follows.</p>
-<div class="sourceCode" id="cb6"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb7"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">WCPM_all</span> <span class="op">&lt;-</span> <span class="fu"><a href="reference/scoring.html">scoring</a></span><span class="op">(</span>calib.data<span class="op">=</span><span class="va">MCEM_run</span>, </span>
 <span>                    data <span class="op">=</span> <span class="va">passage2</span>,</span>
 <span>                    person.id <span class="op">=</span> <span class="st">"id.student"</span>,</span>
@@ -265,7 +268,7 @@
 <p>If the computations of WCPM scores and/or factor scores for only selected cases are desired, a list of cases needs to be provided by the <code>cases =</code> argument. The list of cases has to be a one-variable data frame with a variable name <code>cases</code>. The format of case values should be: <code>personid_occasion</code>. This one-variable data frame can be created manually, just like shown below. Also, it can be generated by the <code><a href="reference/get.cases.html">get.cases()</a></code> function, which will be shown later in this document.</p>
 <p>A case is identified by the combination of the person ID and testing occasion, separated by an underscore (for example, 2033_Fall). The group variable is not part of the case identifier. It is treated as descriptive information associated with the person-occasion case and is retained in the scoring output.</p>
 <p>If no occasion variable is supplied, bspam internally creates a single default occasion with the value 1. Thus, all observations for a person belong to the same occasion.</p>
-<div class="sourceCode" id="cb7"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb8"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">sample.cases</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/data.frame.html" class="external-link">data.frame</a></span><span class="op">(</span>cases <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"2033_fall"</span>, <span class="st">"2043_fall"</span>, <span class="st">"2089_fall"</span><span class="op">)</span><span class="op">)</span></span>
 <span><span class="va">WCPM_sample</span> <span class="op">&lt;-</span> <span class="fu"><a href="reference/scoring.html">scoring</a></span><span class="op">(</span>calib.data <span class="op">=</span> <span class="va">MCEM_run</span>, </span>
 <span>                       data <span class="op">=</span> <span class="va">passage2</span>,</span>
@@ -287,7 +290,7 @@
 </h4>
 <p>Also, we can specify a set of tasks (i.e., passages) to scale the WCPM scores. If WCPM scores are scaled with a set of passages that is different from the set of passages the student read, the set of passages is referred to as an <strong>external passage set</strong> for the ORF assessment context, or <strong>external task set</strong> in general.</p>
 <p>The use of an external passage set is particularly important in the context of ORF assessment to make the estimated WCPM scores to be comparable between students who read different sets of passages, as well as within students for longitudinal data, where a student is likely to read different sets of passages.</p>
-<div class="sourceCode" id="cb8"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb9"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">WCPM_sample_ext1</span> <span class="op">&lt;-</span> <span class="fu"><a href="reference/scoring.html">scoring</a></span><span class="op">(</span>calib.data <span class="op">=</span> <span class="va">MCEM_run</span>, </span>
 <span>                            data <span class="op">=</span> <span class="va">passage2</span>,</span>
 <span>                            person.id <span class="op">=</span> <span class="st">"id.student"</span>,</span>
@@ -304,7 +307,7 @@
 <span>                            type <span class="op">=</span> <span class="st">"orf"</span><span class="op">)</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/summary.html" class="external-link">summary</a></span><span class="op">(</span><span class="va">WCPM_sample_ext1</span><span class="op">)</span></span></code></pre></div>
 <p>A fully Bayesian approach can also be used as an estimator in the <code><a href="reference/scoring.html">scoring()</a></code> function. Note that if <code>est="bayes"</code> is specified, there is no need to use the <code>se=</code> argument. By default, the standard deviations of the posterior distributions are reported as the standard errors, along with 95% high density intervals, which is analogous to 95% confidence intervals. Here is an example of using the fully Bayesian approach for estimating WCPM scores from the same external passages used in the previous example.</p>
-<div class="sourceCode" id="cb9"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb10"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">WCPM_sample_ext1_bayes</span> <span class="op">&lt;-</span> <span class="fu"><a href="reference/scoring.html">scoring</a></span><span class="op">(</span>calib.data<span class="op">=</span><span class="va">MCEM_run</span>, </span>
 <span>                                  data <span class="op">=</span> <span class="va">passage2</span>,</span>
 <span>                                  person.id <span class="op">=</span> <span class="st">"id.student"</span>,</span>
@@ -332,7 +335,7 @@ For sentence-level data, set <code>sentence_level = TRUE</code> and provide a <c
 <p>The automatically created values are occasion = 1 and group = 1, so users should leave these arguments unspecified rather than manually adding dummy columns when the corresponding information is not present in their data.</p>
 <p>The output from the <code><a href="reference/prep.html">prep()</a></code> function is a list of two components. The <code>data.long</code> component is a data frame, which is a long format of student response data, and the <code>data.wide</code> is list that contains four components, including a wide format of the data, as well as other information such as the number of passages and the number of words for each passage.</p>
 <p>One benefit of this two-step approach is that we can use another utility function <code><a href="reference/get.cases.html">get.cases()</a></code> to generate a list of unique cases with the output of the <code><a href="reference/prep.html">prep()</a></code> function. This list can be useful when our interest is to estimate WCPM scores only for selected cases.</p>
-<div class="sourceCode" id="cb10"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb11"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">data</span> <span class="op">&lt;-</span> <span class="fu"><a href="reference/prep.html">prep</a></span><span class="op">(</span>data <span class="op">=</span> <span class="va">passage2</span>,</span>
 <span>             person.id <span class="op">=</span> <span class="st">"id.student"</span>,</span>
 <span>             occasion <span class="op">=</span> <span class="st">"occasion"</span>,</span>
@@ -342,18 +345,18 @@ For sentence-level data, set <code>sentence_level = TRUE</code> and provide a <c
 <span>             obs.counts <span class="op">=</span> <span class="st">"wrc"</span>,</span>
 <span>             time <span class="op">=</span> <span class="st">"sec"</span><span class="op">)</span></span></code></pre></div>
 <p>Generate a list of unique cases:</p>
-<div class="sourceCode" id="cb11"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb12"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">all.cases</span> <span class="op">&lt;-</span> <span class="fu"><a href="reference/get.cases.html">get.cases</a></span><span class="op">(</span><span class="va">data</span><span class="op">$</span><span class="va">data.long</span><span class="op">)</span></span>
 <span><span class="va">all.cases</span></span></code></pre></div>
 <p><strong>Step 2:</strong> Run the <code><a href="reference/scoring.html">scoring()</a></code> function to estimate WCPM scores. Note that we pass the output object <code>MCEM_run</code> from the passage calibration phase, as well as the manipulated data <code>data.long</code> from Step 1. By default, WCPM scores will be estimated for all cases in the data. Additionally, there are several estimator options and standard error estimation options. In this example, maximum a priori (MAP) estimators for model parameter estimation and analytic approach to estimate standard errors are used.</p>
-<div class="sourceCode" id="cb12"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb13"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">WCPM_all</span> <span class="op">&lt;-</span> <span class="fu"><a href="reference/scoring.html">scoring</a></span><span class="op">(</span>calib.data<span class="op">=</span><span class="va">MCEM_run</span>, </span>
 <span>                    data <span class="op">=</span> <span class="va">data</span><span class="op">$</span><span class="va">data.long</span>,</span>
 <span>                    est <span class="op">=</span> <span class="st">"map"</span>, </span>
 <span>                    se <span class="op">=</span> <span class="st">"analytic"</span>,</span>
 <span>                    type <span class="op">=</span> <span class="st">"orf"</span><span class="op">)</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/summary.html" class="external-link">summary</a></span><span class="op">(</span><span class="va">WCPM_all</span><span class="op">)</span></span></code></pre></div>
-<div class="sourceCode" id="cb13"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb14"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">WCPM_sample_ext2</span> <span class="op">&lt;-</span> <span class="fu"><a href="reference/scoring.html">scoring</a></span><span class="op">(</span>calib.data<span class="op">=</span><span class="va">MCEM_run</span>, </span>
 <span>                            data <span class="op">=</span> <span class="va">data</span><span class="op">$</span><span class="va">data.long</span>,</span>
 <span>                            cases <span class="op">=</span> <span class="va">sample.cases</span>, </span>
@@ -375,7 +378,7 @@ For sentence-level data, set <code>sentence_level = TRUE</code> and provide a <c
 <div class="section level4">
 <h4 id="testlet-calibration">Testlet Calibration<a class="anchor" aria-label="anchor" href="#testlet-calibration"></a>
 </h4>
-<div class="sourceCode" id="cb14"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb15"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">Testlet_run</span> <span class="op">&lt;-</span> <span class="fu"><a href="reference/fit.model.html">fit.model</a></span><span class="op">(</span></span>
 <span>  data        <span class="op">=</span> <span class="va">sentence.level.data</span>,</span>
 <span>  person.id   <span class="op">=</span> <span class="st">"id.student"</span>,</span>
@@ -388,17 +391,17 @@ For sentence-level data, set <code>sentence_level = TRUE</code> and provide a <c
 <span>  verbose     <span class="op">=</span> <span class="cn">TRUE</span></span>
 <span><span class="op">)</span></span></code></pre></div>
 <p>The estimated testlet parameter is reported as part of the hyper-parameters.</p>
-<div class="sourceCode" id="cb15"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb16"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">Testlet_run</span><span class="op">$</span><span class="va">hyper.param</span></span></code></pre></div>
 <p>Task- and sentence-level parameters can be extracted by:</p>
-<div class="sourceCode" id="cb16"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb17"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">Testlet_run</span><span class="op">$</span><span class="va">task.param</span></span></code></pre></div>
 </div>
 <div class="section level4">
 <h4 id="testlet-scoring">Testlet Scoring<a class="anchor" aria-label="anchor" href="#testlet-scoring"></a>
 </h4>
 <p>The scoring by the MAP can be done for this data set by:</p>
-<div class="sourceCode" id="cb17"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb18"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">Testlet_scoring</span> <span class="op">&lt;-</span> </span>
 <span>  <span class="fu"><a href="reference/scoring.html">scoring</a></span><span class="op">(</span>calib.data <span class="op">=</span> <span class="va">Testlet_run</span>,</span>
 <span>          data <span class="op">=</span> <span class="va">sentence.level.data</span>,</span>
@@ -418,7 +421,7 @@ For sentence-level data, set <code>sentence_level = TRUE</code> and provide a <c
 </h3>
 <p>In some circumstances, a test may be designed as a speeded test, such that many examinees do not complete all the tasks in the test. For example, the traditional administration of the ORF test only gives the student 60 seconds to read aloud the given passage, which is typically consisted of 250 words. In this case, many students do not finish reading the entire passage. The <code>bspam</code> R package can score such a data set by the censored model both for the regular and the testlet models.</p>
 <p>For example, the package includes <code>sentence.cens.low</code> and <code>sentence.cens.high</code> for demonstrating sentence-level scoring with censored observations. A censored testlet scoring analysis can be run as follows:</p>
-<div class="sourceCode" id="cb18"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb19"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">Testlet_scoring_cens</span> <span class="op">&lt;-</span> </span>
 <span>  <span class="fu"><a href="reference/scoring.html">scoring</a></span><span class="op">(</span>calib.data <span class="op">=</span> <span class="va">Testlet_run</span>,</span>
 <span>          data <span class="op">=</span> <span class="va">sentence.cens.low</span>,</span>
@@ -438,11 +441,11 @@ For sentence-level data, set <code>sentence_level = TRUE</code> and provide a <c
 <div class="section level2">
 <h2 id="plotting">Plotting<a class="anchor" aria-label="anchor" href="#plotting"></a>
 </h2>
-<div class="sourceCode" id="cb19"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb20"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="reference/plot.task.html">plot.task</a></span><span class="op">(</span><span class="va">MCEM_run</span>, parameter <span class="op">=</span> <span class="st">"a"</span>, sort <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span></span>
 <span><span class="fu"><a href="reference/plot.person.html">plot.person</a></span><span class="op">(</span><span class="va">WCPM_all</span>, parameter <span class="op">=</span> <span class="st">"wcpm"</span>, show.se <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span></span></code></pre></div>
 <p>Additional plotting functions documented in the package include <code><a href="reference/plot.information.html">plot.information()</a></code> for calibration information and <code><a href="reference/plot.wcpm.html">plot.wcpm()</a></code> for comparing observed and model-based WCPM scores.</p>
-<div class="sourceCode" id="cb20"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb21"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="reference/plot.information.html">plot.information</a></span><span class="op">(</span><span class="va">MCEM_run</span><span class="op">)</span></span>
 <span><span class="fu"><a href="reference/plot.wcpm.html">plot.wcpm</a></span><span class="op">(</span><span class="va">WCPM_all</span><span class="op">)</span></span></code></pre></div>
 </div>
@@ -453,13 +456,13 @@ For sentence-level data, set <code>sentence_level = TRUE</code> and provide a <c
 <p>To cite package ‘bspam’ in publications use:</p>
 <p>Wang K, Kamata A, Potgieter C, Nese J, Kara Y, Somsong S, Qiao X (2023). bspam: Speed-Accuracy Psychometric Modeling for Binomial Count Outcome Data with R. R package version 1.2.5, <a href="https://github.com/kamataak/bspam" class="external-link">https://github.com/kamataak/bspam</a></p>
 <p>A BibTeX entry for LaTeX users is</p>
-<p>@Manual{, title = {bspam: Speed-Accuracy Psychometric Modeling for Binomial Count Outcome Data with R}, author = {Kuo Wang and Akihito Kamata and Cornelis J. Potgieter and Joseph F. T. Nese and Yusuf Kara and Sarunya Somsong and Xin Qiao}, year = {2023}, note = {R package version 1.2.5}, url = {<a href="https://github.com/kamataak/bspam" class="external-link uri">https://github.com/kamataak/bspam</a>}, }</p>
+<p>@Manual{, title = {bspam: Speed-Accuracy Psychometric Modeling for Binomial Count Outcome Data with R}, author = {Kuo Wang and Akihito Kamata and Cornelis J. Potgieter and Joseph F. T. Nese and Yusuf Kara and Sarunya Somsong and Xin Qiao}, year = {2023}, note = {R package version 1.2.6}, url = {<a href="https://github.com/kamataak/bspam" class="external-link uri">https://github.com/kamataak/bspam</a>}, }</p>
 </div>
 <div class="section level2">
 <h2 id="references">References<a class="anchor" aria-label="anchor" href="#references"></a>
 </h2>
 <p>Kara, Y., Kamata, A., Potgieter, C., &amp; Nese, J. F. (2020). Estimating model-based oral reading fluency: A bayesian approach with a binomial-lognormal joint latent model. Educational and Psychological Measurement, 1–25.</p>
-<p>Nese, J. F. T. &amp; Kamata, A. (2014-2018). Measuring Oral Reading Fluency: Computerized Oral Reading Evaluation (Project No. R305A140203) <math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi><mi>r</mi><mi>a</mi><mi>n</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">Grant</annotation></semantics></math>. Institute of Education Sciences, U.S. Department of Education. <a href="https://ies.ed.gov/funding/grantsearch/details.asp?ID=1492" class="external-link uri">https://ies.ed.gov/funding/grantsearch/details.asp?ID=1492</a></p>
+<p>Nese, J. F. T. &amp; Kamata, A. (2014-2018). Measuring Oral Reading Fluency: Computerized Oral Reading Evaluation (Project No. R305A140203) <math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi><mi>r</mi><mi>a</mi><mi>n</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">Grant</annotation></semantics></math>. Institute of Education Sciences, U.S. Department of Education.</p>
 <p>Potgieter, N., Kamata, A., &amp; Kara, Y. (2017). An EM algorithm for estimating an oral reading speed and accuracy model. Manuscript submitted for publication.</p>
 <p>Qiao, X, Potgieter, N., &amp; Kamata, A. (2023). Likelihood Estimation of Model-based Oral Reading Fluency. Manuscript submitted for publication.</p>
 </div>
@@ -475,6 +478,7 @@ For sentence-level data, set <code>sentence_level = TRUE</code> and provide a <c
   </main><aside class="col-md-3"><div class="links">
 <h2 data-toc-skip>Links</h2>
 <ul class="list-unstyled">
+<li><a href="https://cloud.r-project.org/package=bspam" class="external-link">View on CRAN</a></li>
 <li><a href="https://github.com/kamataak/bspam/" class="external-link">Browse source code</a></li>
 <li><a href="https://github.com/kamataak/bspam/issues" class="external-link">Report a bug</a></li>
 </ul>
@@ -498,13 +502,13 @@ For sentence-level data, set <code>sentence_level = TRUE</code> and provide a <c
 <div class="developers">
 <h2 data-toc-skip>Developers</h2>
 <ul class="list-unstyled">
-<li>Kuo Wang <br><small class="roles"> Author, contributor </small> <a href="https://orcid.org/0000-0002-4925-0591" target="orcid.widget" aria-label="ORCID" class="external-link"><span class="fab fa-orcid orcid" aria-hidden="true"></span></a> </li>
-<li>Akihito Kamata <br><small class="roles"> Author, maintainer </small> <a href="https://orcid.org/0000-0001-9570-1464" target="orcid.widget" aria-label="ORCID" class="external-link"><span class="fab fa-orcid orcid" aria-hidden="true"></span></a> </li>
-<li>Cornelis J. Potgieter <br><small class="roles"> Author </small> <a href="https://orcid.org/0000-0002-1995-6817" target="orcid.widget" aria-label="ORCID" class="external-link"><span class="fab fa-orcid orcid" aria-hidden="true"></span></a> </li>
-<li>Joseph F. T. Nese <br><small class="roles"> Author </small> <a href="https://orcid.org/0000-0002-9878-7395" target="orcid.widget" aria-label="ORCID" class="external-link"><span class="fab fa-orcid orcid" aria-hidden="true"></span></a> </li>
-<li>Yusuf Kara <br><small class="roles"> Author </small> <a href="https://orcid.org/0000-0003-0691-0630" target="orcid.widget" aria-label="ORCID" class="external-link"><span class="fab fa-orcid orcid" aria-hidden="true"></span></a> </li>
-<li>Sarunya Somsong <br><small class="roles"> Author </small> <a href="https://orcid.org/0000-0002-4974-7346" target="orcid.widget" aria-label="ORCID" class="external-link"><span class="fab fa-orcid orcid" aria-hidden="true"></span></a> </li>
-<li>Xin Qiao <br><small class="roles"> Author </small> <a href="https://orcid.org/0000-0002-3248-7859" target="orcid.widget" aria-label="ORCID" class="external-link"><span class="fab fa-orcid orcid" aria-hidden="true"></span></a> </li>
+<li>Kuo Wang <br><small class="roles"> Author, maintainer </small> <a href="https://orcid.org/0000-0002-4925-0591" target="orcid.widget" aria-label="ORCID" class="external-link"><span class="fab fa-orcid orcid" aria-hidden="true"></span></a>  </li>
+<li>Akihito Kamata <br><small class="roles"> Author, contributor </small> <a href="https://orcid.org/0000-0001-9570-1464" target="orcid.widget" aria-label="ORCID" class="external-link"><span class="fab fa-orcid orcid" aria-hidden="true"></span></a>  </li>
+<li>Cornelis J. Potgieter <br><small class="roles"> Author </small> <a href="https://orcid.org/0000-0002-1995-6817" target="orcid.widget" aria-label="ORCID" class="external-link"><span class="fab fa-orcid orcid" aria-hidden="true"></span></a>  </li>
+<li>Joseph F. T. Nese <br><small class="roles"> Author </small> <a href="https://orcid.org/0000-0002-9878-7395" target="orcid.widget" aria-label="ORCID" class="external-link"><span class="fab fa-orcid orcid" aria-hidden="true"></span></a>  </li>
+<li>Yusuf Kara <br><small class="roles"> Author </small> <a href="https://orcid.org/0000-0003-0691-0630" target="orcid.widget" aria-label="ORCID" class="external-link"><span class="fab fa-orcid orcid" aria-hidden="true"></span></a>  </li>
+<li>Sarunya Somsong <br><small class="roles"> Author </small> <a href="https://orcid.org/0000-0002-4974-7346" target="orcid.widget" aria-label="ORCID" class="external-link"><span class="fab fa-orcid orcid" aria-hidden="true"></span></a>  </li>
+<li>Xin Qiao <br><small class="roles"> Author </small> <a href="https://orcid.org/0000-0002-3248-7859" target="orcid.widget" aria-label="ORCID" class="external-link"><span class="fab fa-orcid orcid" aria-hidden="true"></span></a>  </li>
 </ul>
 </div>
 
@@ -519,7 +523,7 @@ For sentence-level data, set <code>sentence_level = TRUE</code> and provide a <c
 </div>
 
 <div class="pkgdown-footer-right">
-  <p>Site built with <a href="https://pkgdown.r-lib.org/" class="external-link">pkgdown</a> 2.1.1.</p>
+  <p>Site built with <a href="https://pkgdown.r-lib.org/" class="external-link">pkgdown</a> 2.2.1.</p>
 </div>
 
     </footer>
